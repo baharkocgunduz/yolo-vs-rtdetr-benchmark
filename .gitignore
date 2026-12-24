@@ -1,0 +1,14 @@
+# Veri seti (data/prepare_visdrone.py indirir)
+data/VisDrone/
+data/downloads/
+
+# Eğitim çıktıları ve ağırlıklar
+runs/
+*.pt
+*.onnx
+*.engine
+
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/

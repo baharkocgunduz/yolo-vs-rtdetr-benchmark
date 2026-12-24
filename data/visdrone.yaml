@@ -1,0 +1,17 @@
+# VisDrone2019-DET: YOLO ve RT-DETR eğitimlerinin ortak veri tanımı.
+# Yollar bu dosyanın bulunduğu klasöre göredir. Önce: python data/prepare_visdrone.py
+train: VisDrone/images/train # 6471 görüntü
+val: VisDrone/images/val # 548 görüntü, model seçimi için
+test: VisDrone/images/test # 1610 görüntü (test-dev), raporlanan sonuçlar için
+
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

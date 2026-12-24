@@ -1,0 +1,2 @@
+# İki model de aynı kütüphane sürümüyle eğitilsin diye sabit.
+ultralytics==8.4.255
